@@ -14,7 +14,8 @@ Template repo for AI-assisted development with [pi](https://github.com/mariozech
 1. Clone / use as template
 2. Install recommended skills:
    ```bash
-   npx skills add vercel-labs/skills@find-skills firecrawl/cli -g -y
+   npx skills add firecrawl/cli -g -y
+   npx skills add https://github.com/currents-dev/playwright-best-practices-skill --skill playwright-best-practices -g -y
    ```
 3. Start working:
    ```bash
